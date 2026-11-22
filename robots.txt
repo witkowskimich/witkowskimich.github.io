@@ -1,0 +1,13 @@
+# Obrazki i filmy z portfolio nie mogą trafiać do wyszukiwarek (w tym Grafiki Google).
+# Sama strona /portfolio/ ma znacznik noindex, więc robot może ją odczytać i nie pokaże jej w wynikach.
+User-agent: *
+Disallow: /portfolio/img/
+Disallow: /portfolio/realizacje/
+Disallow: /portfolio/narzedzia/
+Disallow: /portfolio/zjezdzalnie/
+Disallow: /portfolio/sprites/
+Disallow: /*.jpg$
+Disallow: /*.jpeg$
+Disallow: /*.png$
+Disallow: /*.webp$
+Disallow: /*.mp4$
