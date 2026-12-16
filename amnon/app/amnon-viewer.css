@@ -15,7 +15,7 @@ button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
 #top>*{pointer-events:auto}
 .brand{display:flex;align-items:center;gap:16px;background:linear-gradient(135deg,#0868ad 0%,#0b8fd6 55%,#2bc0f0 100%);padding:8px 24px 8px 14px;border-radius:var(--r);box-shadow:var(--sh)}
 .brand .logo{height:58px;display:block;filter:drop-shadow(0 1px 1px rgba(0,0,0,.15))}
-#title{color:#fff;font-size:18px;font-weight:600;max-width:34vw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-left:16px;border-left:1px solid rgba(255,255,255,.35)}
+#title{display:block;color:#fff;font-size:18px;font-weight:600;max-width:34vw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .tools{display:flex;gap:8px;align-items:center;flex-wrap:wrap;justify-content:flex-end;padding-top:12px}
 .tools>button{background:var(--panel);backdrop-filter:blur(12px);border-radius:14px;height:50px;box-shadow:var(--sh);border:1px solid rgba(255,255,255,.7)}
 .tools>button{min-width:50px;padding:0 15px;display:flex;align-items:center;justify-content:center;gap:8px;color:var(--brand);transition:transform .12s,background .12s}
@@ -135,7 +135,8 @@ body.picking #hint{display:none}
   .brand{padding:6px 14px 6px 8px;gap:10px;min-width:0;width:max-content;max-width:100%}
   #top{justify-content:space-between}
   .brand .logo{height:36px;flex:none}
-  #title{display:block;font-size:15px;max-width:none;min-width:0;padding-left:10px}
+  #title{display:block;font-size:15px;max-width:none;min-width:0}
+  .btitle{padding-left:10px;min-width:0}
   #btn-drawing{display:none!important}
   .tools{padding-top:0;flex-wrap:nowrap;gap:6px;flex:none}
   .tools>button{display:none}
@@ -267,9 +268,9 @@ body.q-niska #btn-fountain{display:none!important}
 .qpop>button small{font-size:13px;color:var(--mut);line-height:1.35}
 .qpop>button.on{background:linear-gradient(135deg,var(--brand),var(--brand2))}
 .qpop>button.on strong,.qpop>button.on small{color:#fff}
-#resbox label{position:relative}
-#resbox label em{position:absolute;right:0;top:0;font-style:normal;font-weight:600;color:var(--brand)}
-#resbox input[type=range]{accent-color:var(--brand)}
+#qbox label{position:relative}
+#qbox label em{position:absolute;right:0;top:0;font-style:normal;font-weight:600;color:var(--brand)}
+#qbox input[type=range]{accent-color:var(--brand)}
 .respre{display:flex;gap:5px}
 .respre button{flex:1;padding:7px 0;border-radius:9px;background:rgba(11,127,200,.08);font-size:13.5px;font-weight:600;color:var(--brand)}
 .respre button.on{background:linear-gradient(135deg,var(--brand),var(--brand2));color:#fff}
@@ -296,3 +297,109 @@ body.q-niska #btn-fountain{display:none!important}
   .pfoot button.ico{flex:0 0 38px;padding:6px 0;font-size:18px}
   .pkhead{padding:6px 8px}
 }
+
+/* logo z nazwą projektu = przycisk zmiany projektu (zamiast osobnego przycisku „Projekty”) */
+.brand{font:inherit;text-align:left;cursor:pointer;border:0;transition:filter .15s,box-shadow .15s,transform .12s}
+.btitle{display:flex;flex-direction:column;justify-content:center;min-width:0;padding-left:16px;border-left:1px solid rgba(255,255,255,.35)}
+.bcap{display:grid;white-space:nowrap;font-size:12px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:rgba(255,255,255,.78);line-height:1.25;margin-bottom:1px}
+.bcap>span{grid-area:1/1;transition:opacity .15s,transform .15s}
+.bcap-b{opacity:0;transform:translateY(4px)}
+.bswap{flex:none;width:36px;height:36px;margin-left:2px;margin-right:-8px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,.18);color:#fff;font-style:normal;box-shadow:inset 0 0 0 1px rgba(255,255,255,.28);transition:background .15s,transform .25s}
+.bswap svg{width:20px;height:20px}
+body:not(.has-model) .bcap,body:not(.has-model) .bswap{display:none}
+body:not(.has-model) .brand{cursor:default}
+body.has-model .brand:hover{filter:brightness(1.07);box-shadow:0 12px 36px rgba(8,52,92,.32);transform:translateY(-1px)}
+body.has-model .brand:hover .bswap,body.picking.has-model .bswap{background:#fff;color:var(--brand)}
+body.has-model .brand:hover .bcap-a,body.picking.has-model .bcap-a{opacity:0;transform:translateY(-4px)}
+body.has-model .brand:hover .bcap-b,body.picking.has-model .bcap-b{opacity:1;transform:none}
+body.picking.has-model .bswap{transform:rotate(180deg)}
+.brand:focus-visible{outline:3px solid #fff;outline-offset:2px}
+
+/* informacje o projekcie pod rysunkiem zestawczym (wartości z panelu sterowania) */
+#pinfo{display:flex;flex-direction:column;width:0;min-width:100%;background:var(--panel);backdrop-filter:blur(12px);border-radius:var(--r);box-shadow:var(--sh);border:1px solid rgba(255,255,255,.7);overflow:hidden}
+#pinfo[hidden]{display:none!important}
+#pinfo-head{display:flex;align-items:center;gap:9px;height:46px;padding:0 14px 0 18px;color:var(--brand);text-align:left}
+#pinfo-head span{flex:1;font-size:16px;font-weight:600;color:var(--txt);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#pinfo-head:hover{background:rgba(255,255,255,.6)}
+.pchev{font-style:normal;font-size:14px;color:var(--mut);transition:transform .2s}
+#pinfo.closed .pchev{transform:rotate(-90deg)}
+#pinfo-body{display:flex;flex-direction:column;gap:2px;padding:2px 10px 12px}
+#pinfo.closed #pinfo-body{display:none}
+.pi-row{display:flex;align-items:center;gap:12px;padding:7px 8px;border-top:1px solid var(--line)}
+.pi-row:first-child{border-top:0}
+.pi-ico{flex:none;width:22px;display:flex;align-items:center;justify-content:center;color:var(--brand);opacity:.75}
+.pi-ico svg{width:20px;height:20px}
+.pi-t{display:flex;flex-direction:column;min-width:0}
+.pi-t small{font-size:12.5px;color:var(--mut);font-weight:600;text-transform:uppercase;letter-spacing:.06em}
+.pi-t b{font-size:16.5px;color:var(--txt);font-weight:700;overflow-wrap:anywhere}
+body:not(.has-info) .needs-info{display:none!important}
+
+/* „‹ Cofnij” w oknie wyboru koloru */
+#picker-close{width:auto;padding:0 12px 0 8px;display:flex;align-items:center;gap:4px;font-size:14px;font-weight:600}
+#picker-close .pk-arr{font-size:24px;line-height:1;margin-top:-3px}
+
+/* wybór koloru HSV (materiały inne niż laminat) */
+#hsv{display:none;flex:1;overflow:auto;padding:14px 16px 16px;flex-direction:column;gap:14px}
+#picker.mode-hsv #hsv{display:flex}
+#picker.mode-hsv #ral-search,#picker.mode-hsv .rtabs,#picker.mode-hsv #ral-grid,#picker.mode-hsv .pknote{display:none}
+.hsv-sv{position:relative;height:210px;border-radius:14px;cursor:crosshair;touch-action:none;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08);background-image:linear-gradient(to top,#000,rgba(0,0,0,0)),linear-gradient(to right,#fff,rgba(255,255,255,0))}
+.hsv-hue{position:relative;height:20px;border-radius:10px;cursor:pointer;touch-action:none;background:linear-gradient(90deg,#f00,#ff0 17%,#0f0 33%,#0ff 50%,#00f 67%,#f0f 83%,#f00)}
+.hsv-k{position:absolute;width:22px;height:22px;margin:-11px 0 0 -11px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 1px rgba(0,0,0,.25),0 2px 6px rgba(0,0,0,.35);pointer-events:none}
+.hsv-hue .hsv-k{top:50%}
+.hsv-row{display:flex;align-items:center;gap:12px}
+.hsv-prev{display:flex;flex:none;width:92px;height:44px;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(8,52,92,.2);border:2px solid #fff}
+.hsv-prev i{flex:1;cursor:pointer}
+.hsv-row label{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:var(--mut)}
+.hsv-row input{width:108px;padding:9px 10px;border-radius:10px;border:1px solid var(--line);font:inherit;font-size:15px;color:var(--txt);text-transform:uppercase}
+.hsv-vals{font-size:13px;color:var(--mut);margin-left:auto;text-align:right;line-height:1.35}
+.hsv-sw{display:grid;grid-template-columns:repeat(8,1fr);gap:6px}
+.hsv-sw button{aspect-ratio:1;border-radius:9px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.12);transition:transform .1s}
+.hsv-sw button:hover{transform:scale(1.1)}
+.hsv-note{margin:0;font-size:13px;color:var(--mut)}
+.hsv-h{font-size:12.5px;color:var(--brand);font-weight:700;text-transform:uppercase;letter-spacing:.08em;margin-bottom:-6px}
+
+/* elementy pogrupowane wg kolekcji Blendera */
+.elcol{margin:4px 2px 6px}
+.elcol>summary{list-style:none;display:flex;align-items:center;gap:8px;cursor:pointer;padding:8px 10px;border-radius:12px;font-size:13px;font-weight:700;color:var(--brand);text-transform:uppercase;letter-spacing:.07em}
+.elcol>summary::-webkit-details-marker{display:none}
+.elcol>summary:hover{background:rgba(11,127,200,.07)}
+.elcol>summary::before{content:'▸';font-size:12px;transition:transform .15s}
+.elcol[open]>summary::before{transform:rotate(90deg)}
+.elcol>summary em{margin-left:auto;font-style:normal;font-weight:600;color:var(--mut);letter-spacing:0;text-transform:none}
+.elcol>summary svg{width:17px;height:17px;flex:none}
+
+/* telefon: logo z nazwą (bez podpisu), mała ikona zmiany; informacje o projekcie jako okienko z menu */
+@media (max-width:760px), (max-height:520px) and (pointer:coarse){
+  .bcap{display:none}
+  .bswap{display:none}   /* mało miejsca – nazwa ważniejsza; dotknięcie logo i tak zmienia projekt */
+  #pinfo{display:none!important}
+  body.info-open.has-model #pinfo:not([hidden]){display:flex!important;position:fixed;top:72px;left:10px;right:10px;width:auto;min-width:0;z-index:6;max-height:calc(100vh - 90px);overflow:auto;background:var(--panel2)}
+  .hsv-vals{font-size:12px}
+  .hsv-sv{height:170px}
+}
+
+/* zamykanie wyboru projektu krzyżykiem (tylko gdy jest otwarty projekt – ekran startowy nie ma czego pokazać) */
+.cwrap{position:relative}
+#carousel-close{position:absolute;top:10px;right:10px;z-index:2;width:38px;height:38px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:17px;color:var(--mut);background:rgba(255,255,255,.85);box-shadow:0 2px 8px rgba(8,52,92,.15);transition:background .12s,color .12s}
+#carousel-close:hover{background:#fff;color:var(--brand)}
+body:not(.has-model) #carousel-close{display:none}
+
+/* pora dnia: suwak z gradientem nieba (noc → świt → dzień → zachód → zmierzch) */
+#sunbox .sunl{display:flex;align-items:baseline;gap:8px;color:var(--txt);font-weight:600}
+#sunbox .sunl em{margin-left:auto;font-style:normal;font-variant-numeric:tabular-nums;color:var(--brand);font-size:17px}
+#sunbox .sunl small{font-weight:500;color:var(--mut);font-size:12.5px}
+.daygrad{-webkit-appearance:none;appearance:none;height:12px!important;border-radius:8px;cursor:pointer;
+  background:linear-gradient(90deg,#2c3561 0%,#8a5a7c 2.5%,#f08a4b 5%,#ffd27a 10%,#a9d8f2 20%,#8ccbf0 50%,#a9d8f2 78%,#ffd27a 88%,#f2783a 95%,#a04a5a 97.5%,#3a3566 100%)}
+.daygrad::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;border-radius:50%;background:#fff;border:4px solid var(--sun);box-shadow:0 2px 6px rgba(0,0,0,.3)}
+.daygrad::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:#fff;border:4px solid var(--sun)}
+.sunscale{display:flex;justify-content:space-between;font-size:11.5px;color:var(--mut);margin-top:-8px;padding:0 2px}
+.sunnote{margin:0;font-size:12.5px;color:var(--mut)}
+
+/* jedno menu „Jakość”: poziomy jakości + rozdzielczość */
+#qbox{max-height:calc(100vh - 120px);overflow:auto}
+.qsep{height:1px;background:var(--line);margin:2px 0}
+.tools>button.dd .qres{font-size:13px;font-weight:600;color:var(--mut);margin-left:2px}
+/* stopka panelu materiałów: dwa rzędy – zapis/wczytanie, osobno przywracanie */
+.pfoot{flex-wrap:wrap}
+.pfoot button{font-size:14px}
+.pfoot button.wide{flex:1 1 100%;background:rgba(11,127,200,.06);font-weight:600}

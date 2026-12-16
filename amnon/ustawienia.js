@@ -5,11 +5,11 @@ window.AMNON_SETTINGS = {
     "predkosc": 1.15,
     "tafla": 0.18,
     "rwanie": 0.9,
-    "biel": 0.07,
+    "biel": 0.15,
     "zalamanie": 0.55,
     "krople": 2.5,
     "szorstkosc": 0,
-    "transmisja": 0.88
+    "transmisja": 0.95
   },
   "woda": {
     "depth": 3.4,
@@ -17,7 +17,7 @@ window.AMNON_SETTINGS = {
     "tile": 0.2,
     "caust": 0.45,
     "sharp": 36,
-    "cscale": 4.4,
+    "cscale": 3.8,
     "cvar": 0.68,
     "waves": 0.045,
     "speed": 1.45,
@@ -29,7 +29,7 @@ window.AMNON_SETTINGS = {
     "typ": "las",
     "placR": 8,
     "placOn": true,
-    "lasOdl": 195,
+    "lasOdl": 180,
     "lasWys": 0.85,
     "rozmycie": 0.78,
     "ostrosc": 30,
@@ -64,15 +64,19 @@ window.AMNON_SETTINGS = {
     "kamDZ": 0
   },
   "slonce": {
-    "az": 7,
-    "el": 68
+    "az": 59,
+    "el": 45.1,
+    "godz": 15.6666619
+  },
+  "lampy": {
+    "kolor": "#fff9f0"
   },
   "projekty": {
     "plac_nr_3": {
       "placR": 8,
       "tlo": "las",
       "placOn": false,
-      "rozmycie": 0.25,
+      "rozmycie": 0.27,
       "ostrosc": 15,
       "kadr": {
         "p": [
@@ -97,7 +101,7 @@ window.AMNON_SETTINGS = {
       "odbarwOd": 61,
       "odbarwDo": 111,
       "atmOn": true,
-      "atmGest": 0.39,
+      "atmGest": 0.32,
       "atmOd": 3,
       "atmWys": 3,
       "atmKolor": 0.16,
@@ -120,7 +124,30 @@ window.AMNON_SETTINGS = {
         "type": "image/jpeg",
         "size": 389654,
         "v": 1797361060945
-      }
+      },
+      "infoNiecka": "1234",
+      "infoWyd": "30m3/h",
+      "infoWiek": "12-79",
+      "matBlok": [
+        "Chodnik",
+        "Brodzik",
+        "Balustrada_1.001",
+        "island_tree_02_branches_hyb.003",
+        "island_tree_02_hyb.003",
+        "searsia_lucida_hyb",
+        "searsia_lucida_hyb.001",
+        "searsia_lucida_hyb.002",
+        "searsia_lucida_hyb.003",
+        "tree_small_02_branches_hyb.003",
+        "tree_small_02_trunk_hyb.003",
+        "DeckChair",
+        "Krawedz_Basenu",
+        "Kraweznik",
+        "SIATKA2.001",
+        "Siatka3",
+        "Trawa",
+        "LEKSAN"
+      ]
     },
     "tarnowo_podgorne": {
       "kadr": {
@@ -153,9 +180,9 @@ window.AMNON_SETTINGS = {
       "coat": 0.75,
       "coatRough": 0.18,
       "env": 1.15,
-      "rysy": 1.55,
+      "rysy": 0.7,
       "mikro": 2.3,
-      "faktura": 0.3,
+      "faktura": 0.4,
       "skala": 0.2
     },
     "STAL": {
@@ -164,9 +191,10 @@ window.AMNON_SETTINGS = {
       "env": 1
     },
     "PRZEZROCZYSTY": {
-      "rough": 0.03,
-      "ior": 1.585,
-      "env": 0.85
+      "rough": 0.025,
+      "ior": 1.45,
+      "env": 1.5,
+      "wygiecie": 1.95
     },
     "SIATKA": {
       "rough": 0.42,
@@ -179,9 +207,9 @@ window.AMNON_SETTINGS = {
     "BILLBOARD": {
       "krzewy": 0.2,
       "drzewa": 0.08,
-      "jasnosc_drzew": 1.02,
+      "jasnosc_drzew": 0.92,
       "jasnosc_krzewow": 0.67,
-      "nasycenie_drzew": 0.52,
+      "nasycenie_drzew": 0.61,
       "nasycenie_krzewow": 1
     },
     "DRZEWA": {
