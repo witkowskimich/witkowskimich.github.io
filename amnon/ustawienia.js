@@ -64,12 +64,23 @@ window.AMNON_SETTINGS = {
     "kamDZ": 0
   },
   "slonce": {
-    "az": 59,
-    "el": 45.1,
-    "godz": 15.6666619
+    "az": 55,
+    "el": 44.4,
+    "godz": 15.7499952
   },
   "lampy": {
     "kolor": "#fff9f0"
+  },
+  "strefy": {
+    "kolor": "#f0dfa3",
+    "jasnosc": 2.55,
+    "grubosc": 0.017,
+    "poswiata": 0.9,
+    "szerokosc": 0.05,
+    "czas": 2.1,
+    "odstep": 0.6,
+    "wypelnienie": 0.14,
+    "puls": 0.36
   },
   "projekty": {
     "plac_nr_3": {
@@ -175,14 +186,14 @@ window.AMNON_SETTINGS = {
   },
   "mat": {
     "LAMINAT": {
-      "rough": 0.24,
-      "spec": 0.82,
-      "coat": 0.75,
-      "coatRough": 0.18,
-      "env": 1.15,
-      "rysy": 0.7,
-      "mikro": 2.3,
-      "faktura": 0.4,
+      "rough": 0.26,
+      "spec": 0.69,
+      "coat": 0.25,
+      "coatRough": 0.1,
+      "env": 1,
+      "rysy": 0.75,
+      "mikro": 1.4,
+      "faktura": 0.25,
       "skala": 0.2
     },
     "STAL": {
@@ -191,10 +202,10 @@ window.AMNON_SETTINGS = {
       "env": 1
     },
     "PRZEZROCZYSTY": {
-      "rough": 0.025,
-      "ior": 1.45,
-      "env": 1.5,
-      "wygiecie": 1.95
+      "rough": 0.045,
+      "ior": 1.325,
+      "env": 1.9,
+      "wygiecie": 0.6
     },
     "SIATKA": {
       "rough": 0.42,

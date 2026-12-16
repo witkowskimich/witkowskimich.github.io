@@ -403,3 +403,14 @@ body:not(.has-model) #carousel-close{display:none}
 .pfoot{flex-wrap:wrap}
 .pfoot button{font-size:14px}
 .pfoot button.wide{flex:1 1 100%;background:rgba(11,127,200,.06);font-weight:600}
+
+/* przełącznik stref hamowania w „Informacje o projekcie” */
+.pi-zone{width:100%;text-align:left;cursor:pointer;border-radius:10px}
+.pi-zone:hover{background:rgba(255,160,60,.08)}
+.pi-zone .pi-t{flex:1}
+.pi-zone .pi-t b{font-size:15px}
+.pi-sw{flex:none;width:38px;height:22px;border-radius:11px;background:rgba(85,113,137,.25);position:relative;transition:background .2s}
+.pi-sw::after{content:'';position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.25);transition:transform .2s}
+.pi-zone.on .pi-sw{background:linear-gradient(135deg,#f08a2c,#ffb14a)}
+.pi-zone.on .pi-sw::after{transform:translateX(16px)}
+.pi-zone.on .pi-ico{color:#e8801f;opacity:1}
