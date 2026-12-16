@@ -1,6 +1,7 @@
 // Domyślne materiały projektu Plac Nr 3 (z pliku amnon_plac_nr_3_materialy.json, 2026-12-15).
 // Przeglądarka nakłada je po otwarciu projektu; „Przywróć wszystko” wraca do nich. Format jak plik „Zapisz plik” w oknie Materiały.
 (window.AMNON_MATDEF = window.AMNON_MATDEF || {})['plac_nr_3'] = {
+ "v": "2026-12-16",
  "n": [
   [
    "nowy_1",
