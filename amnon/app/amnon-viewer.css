@@ -131,8 +131,9 @@ body.picking #hint{display:none}
 /* TELEFON (pion: wąsko, poziom: nisko na ekranie dotykowym): logo z nazwą + [Menu] [pełny ekran] [obrót ekranu] */
 @media (max-width:760px), (max-height:520px) and (pointer:coarse){
   #top{top:10px;left:10px;right:10px;gap:8px;align-items:center}
-  .brandcol{min-width:0;flex:1 1 auto}
-  .brand{padding:6px 12px 6px 8px;gap:10px;min-width:0}
+  .brandcol{min-width:0;flex:0 1 auto}   /* szerokość = logo + nazwa, nie rozciągać */
+  .brand{padding:6px 14px 6px 8px;gap:10px;min-width:0;width:max-content;max-width:100%}
+  #top{justify-content:space-between}
   .brand .logo{height:36px;flex:none}
   #title{display:block;font-size:15px;max-width:none;min-width:0;padding-left:10px}
   #btn-drawing{display:none!important}
@@ -275,3 +276,23 @@ body.q-niska #btn-fountain{display:none!important}
 .resinfo{margin:0;font-size:14px;color:var(--txt);line-height:1.45}
 .resinfo small{color:var(--mut)}
 .reshint{margin:0;font-size:13px;line-height:1.4}
+
+/* TELEFON W POZIOMIE: panel materiałów i wybór RAL z boku, na całą wysokość (od dołu byłby za niski) */
+@media (max-height:520px) and (pointer:coarse) and (orientation:landscape){
+  #colors,#picker{top:8px;bottom:8px;right:8px;left:auto;width:min(430px,56vw);height:auto;z-index:8}
+  #colors{transform:translateX(calc(100% + 24px))}
+  body.colors-open.has-model #colors{transform:none}
+  body.picking #colors{bottom:8px}
+  #picker{z-index:9}
+  .phead{padding:8px 10px 6px 14px;align-items:center}
+  .phead b{font-size:16px}
+  .phead small{display:none}
+  #colors-close{width:34px;height:34px}
+  .ptabs{padding:6px 10px 0}
+  .ptabs button{padding:6px}
+  #colors-list{padding:6px}
+  .pfoot{padding:6px;gap:6px}
+  .pfoot button{padding:7px 6px;font-size:13.5px}
+  .pfoot button.ico{flex:0 0 38px;padding:6px 0;font-size:18px}
+  .pkhead{padding:6px 8px}
+}
