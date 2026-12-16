@@ -122,13 +122,42 @@ body.picking:not(.has-model) .card{flex-basis:390px}
 #hint{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);font-size:14px;color:#fff;background:rgba(8,60,105,.35);backdrop-filter:blur(6px);padding:7px 16px;border-radius:20px;z-index:2;pointer-events:none;white-space:nowrap}
 body.picking #hint{display:none}
 
-@media (max-width:900px){
-  .tools>button span{display:none}
-  #title{display:none}
-  .brand .logo{height:46px}
-  #colors{left:16px;width:auto;top:auto;height:48vh}
-  .card,body.picking:not(.has-model) .card{flex-basis:230px}
+/* tablet / wąskie okno: same ikony */
+@media (max-width:1100px){
+  .tools>button:not(.dd) span{display:none}
   #hint{display:none}
+}
+.tools>button.mob-only,#mmenu{display:none}
+/* TELEFON (pion: wąsko, poziom: nisko na ekranie dotykowym): logo z nazwą + [Menu] [pełny ekran] [obrót ekranu] */
+@media (max-width:760px), (max-height:520px) and (pointer:coarse){
+  #top{top:10px;left:10px;right:10px;gap:8px;align-items:center}
+  .brandcol{min-width:0;flex:1 1 auto}
+  .brand{padding:6px 12px 6px 8px;gap:10px;min-width:0}
+  .brand .logo{height:36px;flex:none}
+  #title{display:block;font-size:15px;max-width:none;min-width:0;padding-left:10px}
+  #btn-drawing{display:none!important}
+  .tools{padding-top:0;flex-wrap:nowrap;gap:6px;flex:none}
+  .tools>button{display:none}
+  .tools>button.mob-only,.tools>#btn-full{display:flex;height:46px;min-width:46px;padding:0 11px;border-radius:13px}
+  #btn-menu span{display:inline;font-size:15px}
+  #mmenu.open{display:flex}
+  #mmenu{width:min(300px,calc(100vw - 20px));gap:2px;padding:8px;max-height:calc(100vh - 80px);overflow:auto}
+  #mmenu>button{display:flex;align-items:center;gap:12px;padding:12px 12px;border-radius:11px;color:var(--brand);text-align:left}
+  #mmenu>button:active,#mmenu>button:hover{background:rgba(11,127,200,.09)}
+  #mmenu>button span{flex:1;font-size:16px;font-weight:600;color:var(--txt)}
+  #mmenu>button .mm-val{font-style:normal;font-size:14px;color:var(--mut)}
+  #mmenu>button.mm-hide{display:none}
+  .pop{width:min(340px,calc(100vw - 20px))!important;right:10px;max-height:calc(100vh - 80px);overflow:auto}
+  #colors{left:10px;right:10px;width:auto;top:auto;bottom:10px;height:52vh}
+  #colors{transform:translateY(calc(100% + 24px))}
+  body.colors-open.has-model #colors{transform:none}
+  body.picking #colors{bottom:10px}
+  #picker{left:10px;right:10px;width:auto;top:auto;bottom:10px;height:62vh}
+  #drawing{padding:8px}
+  .card,body.picking:not(.has-model) .card{flex-basis:200px}
+  #slow{padding:10px}
+  .slow-card{padding:14px 16px}
+  .slow-btns button{flex:1 1 auto}
 }
 
 /* grupy i suwaki w panelu kolorów */
