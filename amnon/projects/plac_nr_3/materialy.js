@@ -1,7 +1,7 @@
-// Domyślne materiały projektu Plac Nr 3 (z pliku amnon_plac_nr_3_materialy.json, 2026-12-15).
-// Przeglądarka nakłada je po otwarciu projektu; „Przywróć wszystko” wraca do nich. Format jak plik „Zapisz plik” w oknie Materiały.
+// Domyślne materiały projektu Plac Nr 3 (z pliku amnon_plac_nr_3_materialy.json, 2026-12-16 12:24 UTC).
+// Przeglądarka nakłada je po otwarciu projektu; „Przywróć wszystko” wraca do nich. Pole v zmieniać przy każdej podmianie zestawu.
 (window.AMNON_MATDEF = window.AMNON_MATDEF || {})['plac_nr_3'] = {
- "v": "2026-12-16",
+ "v": "2026-12-16b",
  "n": [
   [
    "nowy_1",
@@ -11,7 +11,7 @@
  ],
  "c": {
   "LAMINAT_ROZ": [
-   "H170L60C50",
+   "H160L60C55",
    0,
    0.9,
    0.58,
@@ -28,7 +28,7 @@
    "",
    1,
    1,
-   0.89,
+   0.93,
    1
   ],
   "LAMINAT_314": [
@@ -39,7 +39,7 @@
    1
   ],
   "LAMINAT_728": [
-   "6019",
+   "1013",
    0,
    0.9,
    0.35,
@@ -67,7 +67,7 @@
    1
   ],
   "nowy_1": [
-   "5015",
+   "3017",
    0,
    0.9,
    0.88,
@@ -134,16 +134,6 @@
    "Am_Plac_Laminat_1",
    "LAMINAT_ROZ",
    "LAMINAT_314"
-  ],
-  [
-   "Am_Plac_Podesty",
-   "LAMINAT_314",
-   "LAMINAT_728"
-  ],
-  [
-   "Am_Plac_Schody_1",
-   "LAMINAT_314",
-   "LAMINAT_728"
   ],
   [
    "Am_Plac_Z1_Start",
