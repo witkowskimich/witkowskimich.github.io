@@ -29,7 +29,7 @@ window.AMNON_SETTINGS = {
     "typ": "las",
     "placR": 8,
     "placOn": true,
-    "lasOdl": 180,
+    "lasOdl": 170,
     "lasWys": 0.85,
     "rozmycie": 0.78,
     "ostrosc": 30,
@@ -64,23 +64,23 @@ window.AMNON_SETTINGS = {
     "kamDZ": 0
   },
   "slonce": {
-    "az": 55,
+    "az": 296,
     "el": 44.4,
-    "godz": 15.7499952
+    "godz": 10.0833308
   },
   "lampy": {
     "kolor": "#fff9f0"
   },
   "strefy": {
     "kolor": "#f0dfa3",
-    "jasnosc": 2.55,
-    "grubosc": 0.017,
-    "poswiata": 0.9,
-    "szerokosc": 0.05,
-    "czas": 2.1,
-    "odstep": 0.6,
+    "jasnosc": 3.3,
+    "grubosc": 0.011,
+    "poswiata": 0.55,
+    "szerokosc": 0.035,
+    "czas": 2.4,
+    "odstep": 0.4,
     "wypelnienie": 0.14,
-    "puls": 0.36
+    "puls": 0.47
   },
   "projekty": {
     "plac_nr_3": {
@@ -108,8 +108,8 @@ window.AMNON_SETTINGS = {
       "kamDZ": 0.5,
       "kamGora": 7,
       "lasWys": 0.95,
-      "odbarw": 0.64,
-      "odbarwOd": 61,
+      "odbarw": 0.51,
+      "odbarwOd": 26,
       "odbarwDo": 111,
       "atmOn": true,
       "atmGest": 0.32,
@@ -218,9 +218,9 @@ window.AMNON_SETTINGS = {
     "BILLBOARD": {
       "krzewy": 0.2,
       "drzewa": 0.08,
-      "jasnosc_drzew": 0.92,
+      "jasnosc_drzew": 0.91,
       "jasnosc_krzewow": 0.67,
-      "nasycenie_drzew": 0.61,
+      "nasycenie_drzew": 0.44,
       "nasycenie_krzewow": 1
     },
     "DRZEWA": {

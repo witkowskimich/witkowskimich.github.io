@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Amnon – projekty 3D</title>
-<link rel="stylesheet" href="app/amnon-viewer.css?v=20261216k">
+<link rel="stylesheet" href="app/amnon-viewer.css?v=20261217a">
 <link rel="icon" href="app/favicon.png">
 </head>
 <body class="picking">
@@ -28,7 +28,6 @@
     <button id="btn-rotate" class="needs-model" title="Obracanie"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.6-6.4L21 8"/><path d="M21 3v5h-5"/></svg></button>
     <button id="btn-reset" class="needs-model" title="Widok początkowy"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg></button>
     <button id="btn-shot" class="needs-model" title="Zapisz obraz"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 21h16"/></svg></button>
-    <button id="btn-orient" class="mob-only" title="Obróć ekran (pion / poziom)"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="16" rx="2"/><path d="M3 15a9 9 0 0 0 9 6.5"/><path d="m9 19.5 3 2-1 3"/></svg></button>
     <button id="btn-full" title="Pełny ekran"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg></button>
     <button id="btn-q" class="dd" title="Jakość obrazu"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></svg><span>Jakość: <b id="q-label">–</b> <small class="qres" id="res-label">100%</small></span><i class="chev">▾</i></button>
   </nav>
@@ -131,8 +130,20 @@
 <div id="toast"></div>
 <div id="hint" class="needs-model">Lewy przycisk – obrót · prawy – przesuwanie · kółko – przybliżenie</div>
 
-<script src="ustawienia.js?v=20261216k"></script>
-<script src="projects/manifest.js?v=20261216k"></script>
-<script src="app/amnon-viewer.js?v=20261216k"></script>
+<script>
+(function () {   // błędy na ekranie (np. iPhone): nazwa i treść błędu zamiast pustej strony
+  function show(msg) {
+    var d = document.getElementById('amn-err');
+    if (!d) { d = document.createElement('div'); d.id = 'amn-err'; d.style.cssText = 'position:fixed;left:10px;right:10px;bottom:10px;z-index:99999;background:#fff;color:#b3261e;border:1px solid #f3c1bd;border-radius:12px;padding:12px 14px;font:13px/1.4 system-ui,sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.2);white-space:pre-wrap;max-height:40vh;overflow:auto'; document.body.appendChild(d); }
+    d.textContent = 'Błąd przeglądarki 3D – prześlij ten komunikat:\n' + msg + '\n' + navigator.userAgent;
+  }
+  window.AMNON_SHOWERR = show;
+  window.addEventListener('error', function (e) { show((e.message || e) + (e.filename ? ' @ ' + e.filename.split('/').pop() + ':' + e.lineno : '')); });
+  window.addEventListener('unhandledrejection', function (e) { show('Promise: ' + (e.reason && (e.reason.message || e.reason))); });
+})();
+</script>
+<script src="ustawienia.js?v=20261217a"></script>
+<script src="projects/manifest.js?v=20261217a"></script>
+<script src="app/amnon-viewer.js?v=20261217a"></script>
 </body>
 </html>
