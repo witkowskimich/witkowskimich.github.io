@@ -53,6 +53,8 @@ window.AMNON_SETTINGS = {
     "rosKrzewy": 3,
     "rosDrzewa": 6,
     "rosLos": 1,
+    "rosKrzewySkala": 1,
+    "rosDrzewaSkala": 1,
     "ogrodzenieSlupkiOdstep": 2.5,
     "projX": 0,
     "projY": 0,
@@ -121,9 +123,9 @@ window.AMNON_SETTINGS = {
     "kamDZ": 0
   },
   "slonce": {
-    "az": 296,
-    "el": 48.6,
-    "godz": 10.0833308
+    "az": 358,
+    "el": 59.1,
+    "godz": 11.7499968
   },
   "lampy": {
     "kolor": "#fff9f0"
@@ -169,7 +171,7 @@ window.AMNON_SETTINGS = {
       "odbarwOd": 26,
       "odbarwDo": 111,
       "atmOn": true,
-      "atmGest": 0.32,
+      "atmGest": 0.49,
       "atmOd": 3,
       "atmWys": 3,
       "atmKolor": 0.16,
@@ -232,7 +234,7 @@ window.AMNON_SETTINGS = {
       "sc_projY": -0.2,
       "sc_rosLos": 3,
       "sc_rosDrzewa": 11.5,
-      "sc_rosKrzewy": 3,
+      "sc_rosKrzewy": 2.5,
       "obiekty": [
         [
           "lezak",
@@ -272,24 +274,25 @@ window.AMNON_SETTINGS = {
         ],
         [
           "lezak",
-          5.794,
+          6.249,
           -3.542,
-          166.7
+          -176.9
         ],
         [
           "lezak",
-          5.509,
+          6.161,
           -4.506,
-          -175.8
+          172.8
         ],
         [
           "lezak",
-          5.393,
+          6.194,
           -5.379,
           179.4
         ]
       ],
-      "scena": "basen"
+      "scena": "basen",
+      "sc_rosKrzewySkala": 2.25
     },
     "tarnowo_podgorne": {
       "kadr": {
@@ -328,9 +331,9 @@ window.AMNON_SETTINGS = {
       "skala": 0.2
     },
     "STAL": {
-      "rMin": 0.16,
-      "rZakres": 0.54,
-      "env": 1
+      "rMin": 0.08,
+      "rZakres": 0.55,
+      "env": 1.1
     },
     "PRZEZROCZYSTY": {
       "rough": 0.045,
@@ -347,6 +350,7 @@ window.AMNON_SETTINGS = {
       "env": 0.6
     },
     "BILLBOARD": {
+      "staly": 1,
       "krzewy": 0.2,
       "drzewa": 0.08,
       "jasnosc_drzew": 0.91,
@@ -355,12 +359,12 @@ window.AMNON_SETTINGS = {
       "nasycenie_krzewow": 1
     },
     "DRZEWA": {
-      "nasycenie": 0.84,
-      "jasnosc": 0.86,
-      "cien_korony": 0.57,
-      "cien_rzucany": 0.54,
-      "kora_jasnosc": 1.28,
-      "kora_cien": 0.49
+      "nasycenie": 0.82,
+      "jasnosc": 0.92,
+      "cien_korony": 0.6,
+      "cien_rzucany": 0.47,
+      "kora_jasnosc": 1.01,
+      "kora_cien": 0.45
     },
     "TRAWA": {
       "jasnosc": 1.09,
