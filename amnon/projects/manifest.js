@@ -2,6 +2,397 @@ window.AMNON_MANIFEST = {
  "version": 1,
  "projects": [
   {
+   "id": "glubczyce",
+   "name": "Głubczyce",
+   "source": "Amnon_Glubczyce.blend",
+   "collection": null,
+   "exported": "2026-12-17 22:43",
+   "model": "projects/glubczyce/model.glb",
+   "modelJs": "projects/glubczyce/model.glb.js",
+   "thumb": "projects/glubczyce/thumb.png",
+   "bytes": 3793896,
+   "tris": 616563,
+   "noBevel": false,
+   "size": [
+    18.2,
+    11.94,
+    5.55
+   ],
+   "materials": {
+    "SIATKA": {
+     "color": "#5B5B53",
+     "metallic": 0.0,
+     "roughness": 1.0,
+     "alpha": 1.0,
+     "transmission": 0.0,
+     "kind": "SIATKA",
+     "custom": false,
+     "objects": [
+      "SIATKA"
+     ]
+    },
+    "SIATKA2": {
+     "color": "#525252",
+     "metallic": 0.0,
+     "roughness": 1.0,
+     "alpha": 1.0,
+     "transmission": 0.472,
+     "kind": "INNY",
+     "custom": false,
+     "objects": [
+      "SIATKA"
+     ]
+    },
+    "becco": {
+     "color": "#313131",
+     "metallic": 0.0,
+     "roughness": 0.102,
+     "alpha": 1.0,
+     "transmission": 0.0,
+     "kind": "INNY",
+     "custom": false,
+     "objects": [
+      "PAPUGA"
+     ]
+    },
+    "corpo": {
+     "color": "#E72E31",
+     "metallic": 0.0,
+     "roughness": 0.051,
+     "alpha": 1.0,
+     "transmission": 0.0,
+     "kind": "LAMINAT",
+     "custom": true,
+     "objects": [
+      "PAPUGA"
+     ]
+    },
+    "zampa": {
+     "color": "#D2B8B8",
+     "metallic": 0.0,
+     "roughness": 0.5,
+     "alpha": 1.0,
+     "transmission": 0.0,
+     "kind": "INNY",
+     "custom": false,
+     "objects": [
+      "PAPUGA"
+     ]
+    },
+    "zampe": {
+     "color": "#978E8E",
+     "metallic": 0.0,
+     "roughness": 0.5,
+     "alpha": 1.0,
+     "transmission": 0.0,
+     "kind": "INNY",
+     "custom": false,
+     "objects": [
+      "PAPUGA"
+     ]
+    },
+    "corpo.001": {
+     "color": "#E7E7E7",
+     "metallic": 0.0,
+     "roughness": 0.056,
+     "alpha": 1.0,
+     "transmission": 0.0,
+     "kind": "INNY",
+     "custom": false,
+     "objects": [
+      "PAPUGA"
+     ]
+    },
+    "corpo.002": {
+     "color": "#297AE7",
+     "metallic": 0.0,
+     "roughness": 0.0,
+     "alpha": 1.0,
+     "transmission": 0.0,
+     "kind": "LAMINAT",
+     "custom": true,
+     "objects": [
+      "PAPUGA"
+     ]
+    },
+    "corpo.003": {
+     "color": "#FBD347",
+     "metallic": 0.0,
+     "roughness": 0.102,
+     "alpha": 1.0,
+     "transmission": 0.0,
+     "kind": "LAMINAT",
+     "custom": true,
+     "objects": [
+      "PAPUGA"
+     ]
+    },
+    "occhio": {
+     "color": "#191919",
+     "metallic": 0.0,
+     "roughness": 0.046,
+     "alpha": 1.0,
+     "transmission": 0.0,
+     "kind": "INNY",
+     "custom": false,
+     "objects": [
+      "PAPUGA"
+     ]
+    },
+    "LAMINAT_ZIELONY": {
+     "color": "#41A538",
+     "metallic": 0.0,
+     "roughness": 0.439,
+     "alpha": 1.0,
+     "transmission": 0.0,
+     "kind": "LAMINAT",
+     "custom": true,
+     "objects": [
+      "Natrysk Brama.001",
+      "Natrysk Słonecznik.001",
+      "Natrysk Słonecznik.002",
+      "Natrysk Wiadro",
+      "PANEL",
+      "PANEL.003",
+      "PODEST",
+      "RODZINNA",
+      "RODZINNA.001",
+      "SCHODY",
+      "SCHODY.001",
+      "SCHODY.002"
+     ]
+    },
+    "LAMINAT_ZOLTY": {
+     "color": "#E9E11E",
+     "metallic": 0.0,
+     "roughness": 0.439,
+     "alpha": 1.0,
+     "transmission": 0.0,
+     "kind": "LAMINAT",
+     "custom": true,
+     "objects": [
+      "GRZYBEK_1",
+      "PODEST",
+      "SCHODY.002"
+     ]
+    },
+    "STAL": {
+     "color": "#E4E4E4",
+     "metallic": 0.942,
+     "roughness": 0.156,
+     "alpha": 1.0,
+     "transmission": 0.0,
+     "kind": "STAL",
+     "custom": false,
+     "objects": [
+      "ANACONDA KOLNIERZE",
+      "ANACONDA KOLNIERZE.001",
+      "ANACONDA_PODPORA",
+      "BALUSTRADA.006",
+      "KAMIKAZE_PODPORA1",
+      "KAMIKAZE_PODPORA2",
+      "KURTYNA_WODNA",
+      "Natrysk Wiadro",
+      "PANEL",
+      "PANEL.001",
+      "PANEL.002",
+      "PANEL.003",
+      "PANEL.006",
+      "PANELE LEKSAN",
+      "PANELE LEKSAN.001",
+      "PANELE LEKSAN.002",
+      "RODZINNA.001",
+      "SCHODY",
+      "SCHODY.001",
+      "SCHODY.002",
+      "SLUP",
+      "SLUP.001",
+      "SLUPY",
+      "SLUPY.001"
+     ]
+    },
+    "Siatka3": {
+     "color": "#505050",
+     "metallic": 0.0,
+     "roughness": 0.5,
+     "alpha": 1.0,
+     "transmission": 0.0,
+     "kind": "INNY",
+     "custom": false,
+     "objects": [
+      "TRYTYTKI"
+     ]
+    },
+    "LAMINAT_CZERWONY": {
+     "color": "#DF2D2D",
+     "metallic": 0.0,
+     "roughness": 0.441,
+     "alpha": 1.0,
+     "transmission": 0.0,
+     "kind": "LAMINAT",
+     "custom": true,
+     "objects": [
+      "ANAC2",
+      "ANAC2_KOL",
+      "ANACONDA KOLNIERZE",
+      "ANACONDA.002",
+      "GRZYBEK_2",
+      "Natrysk Brama",
+      "Natrysk Słonecznik.001",
+      "Natrysk Słonecznik.002",
+      "PANEL.006"
+     ]
+    },
+    "LAMINAT_BLEKIT": {
+     "color": "#1E57BE",
+     "metallic": 0.0,
+     "roughness": 0.393,
+     "alpha": 1.0,
+     "transmission": 0.0,
+     "kind": "LAMINAT",
+     "custom": true,
+     "objects": [
+      "KAMIKAZE",
+      "Natrysk Wiadro",
+      "PANEL.001",
+      "PANEL.002",
+      "PANELE KAMIKAZE"
+     ]
+    },
+    "LAMINAT_GRANAT": {
+     "color": "#0935AC",
+     "metallic": 0.0,
+     "roughness": 0.393,
+     "alpha": 1.0,
+     "transmission": 0.0,
+     "kind": "LAMINAT",
+     "custom": true,
+     "objects": [
+      "KAMIKAZE_PODPORA1",
+      "KAMIKAZE_PODPORA2",
+      "Natrysk Brama.002"
+     ]
+    },
+    "LEKSAN": {
+     "color": "#E7E7E7",
+     "metallic": 0.0,
+     "roughness": 0.5,
+     "alpha": 1.0,
+     "transmission": 0.0,
+     "kind": "PRZEZROCZYSTY",
+     "custom": false,
+     "objects": [
+      "PANELE LEKSAN",
+      "PANELE LEKSAN.001",
+      "PANELE LEKSAN.002"
+     ]
+    },
+    "STAL.001": {
+     "color": "#E4E4E4",
+     "metallic": 0.942,
+     "roughness": 0.338,
+     "alpha": 1.0,
+     "transmission": 0.0,
+     "kind": "STAL",
+     "custom": false,
+     "objects": [
+      "KAMIKAZE_PODPORA1",
+      "KAMIKAZE_PODPORA2",
+      "PANELE KAMIKAZE"
+     ]
+    },
+    "SILIKON": {
+     "color": "#E7E7E7",
+     "metallic": 0.0,
+     "roughness": 0.5,
+     "alpha": 1.0,
+     "transmission": 0.0,
+     "kind": "INNY",
+     "custom": false,
+     "objects": [
+      "RODZINNA",
+      "RODZINNA.001"
+     ]
+    },
+    "LAMINAT_BLEKIT_PASKI": {
+     "color": "#1E55BD",
+     "metallic": 0.257,
+     "roughness": 0.439,
+     "alpha": 1.0,
+     "transmission": 0.0,
+     "kind": "SIATKA",
+     "custom": false,
+     "objects": [
+      "ANACONDA KOLNIERZE.001"
+     ]
+    },
+    "STREFA_HAMOWANIA": {
+     "color": "#FFC46C",
+     "metallic": 0.0,
+     "roughness": 0.5,
+     "alpha": 1.0,
+     "transmission": 0.0,
+     "kind": "LAMINAT",
+     "custom": true,
+     "objects": [
+      "Strefy_Hamowania"
+     ]
+    }
+   },
+   "collections": {
+    "SIATKA": "Collection",
+    "PAPUGA": "Collection",
+    "PODEST": "PODESTY",
+    "SLUPY": "STAL",
+    "BALUSTRADA.006": "STAL",
+    "KURTYNA_WODNA": "STAL",
+    "SLUP": "STAL",
+    "SLUPY.001": "STAL",
+    "TRYTYTKI": "STAL",
+    "SLUP.001": "STAL",
+    "Natrysk Brama": "ZABAWKI",
+    "Natrysk Wiadro": "ZABAWKI",
+    "Natrysk Brama.001": "ZABAWKI",
+    "Natrysk Brama.002": "ZABAWKI",
+    "GRZYBEK_1": "ZABAWKI",
+    "Natrysk Słonecznik.001": "ZABAWKI",
+    "GRZYBEK_2": "ZABAWKI",
+    "Natrysk Słonecznik.002": "ZABAWKI",
+    "PANEL": "PANELE",
+    "PANEL.003": "PANELE",
+    "PANELE LEKSAN": "PANELE",
+    "PANEL.006": "PANELE",
+    "PANELE KAMIKAZE": "PANELE",
+    "PANEL.001": "PANELE",
+    "PANEL.002": "PANELE",
+    "PANELE LEKSAN.001": "PANELE",
+    "PANELE LEKSAN.002": "PANELE",
+    "KAMIKAZE": "ZJEZDZALNIE",
+    "KAMIKAZE_PODPORA1": "ZJEZDZALNIE",
+    "KAMIKAZE_PODPORA2": "ZJEZDZALNIE",
+    "RODZINNA": "ZJEZDZALNIE",
+    "RODZINNA.001": "ZJEZDZALNIE",
+    "ANACONDA KOLNIERZE": "ZJEZDZALNIE",
+    "ANACONDA_PODPORA": "ZJEZDZALNIE",
+    "ANACONDA KOLNIERZE.001": "ZJEZDZALNIE",
+    "ANAC2": "ZJEZDZALNIE",
+    "ANAC2_KOL": "ZJEZDZALNIE",
+    "ANACONDA.002": "ZJEZDZALNIE",
+    "SCHODY": "SCHODKI",
+    "SCHODY.001": "SCHODKI",
+    "SCHODY.002": "SCHODKI",
+    "Strefy_Hamowania": "STREFY_HAMOWANIA"
+   },
+   "draco": true,
+   "otoczenie": "env_amnon",
+   "scena": {
+    "dl": 19.35,
+    "szer": 15.59,
+    "projX": -1.088,
+    "projY": 0.454
+   }
+  },
+  {
    "id": "plac_nr_3",
    "name": "Plac Nr 3",
    "source": "Amnon_Plac_Nr_3.blend",
