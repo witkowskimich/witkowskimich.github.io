@@ -1,7 +1,8 @@
 // Domyślne materiały projektu Plac Nr 3 (z pliku amnon_plac_nr_3_materialy.json, 2026-12-16 12:24 UTC).
+// 17.12: ogrodzenie (Balustrada_1.001) jaśniejsze o 15 % (jasność 0,31 → 0,357).
 // Przeglądarka nakłada je po otwarciu projektu; „Przywróć wszystko” wraca do nich. Pole v zmieniać przy każdej podmianie zestawu.
 (window.AMNON_MATDEF = window.AMNON_MATDEF || {})['plac_nr_3'] = {
- "v": "2026-12-16b",
+ "v": "2026-12-17a",
  "n": [
   [
    "nowy_1",
@@ -63,7 +64,7 @@
    "",
    0.13,
    0.76,
-   0.31,
+   0.357,
    1
   ],
   "nowy_1": [
