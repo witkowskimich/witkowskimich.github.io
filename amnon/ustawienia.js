@@ -123,31 +123,31 @@ window.AMNON_SETTINGS = {
     "kamDZ": 0
   },
   "slonce": {
-    "az": 358,
-    "el": 59.1,
-    "godz": 11.7499968
+    "az": 327,
+    "el": 56.7,
+    "godz": 11.249997
   },
   "lampy": {
     "kolor": "#fff9f0"
   },
   "strefy": {
     "kolor": "#f0dfa3",
-    "jasnosc": 3.3,
+    "jasnosc": 2.6,
     "grubosc": 0.011,
-    "poswiata": 0.55,
-    "szerokosc": 0.035,
+    "poswiata": 0.7,
+    "szerokosc": 0.055,
     "czas": 2.4,
     "odstep": 0.4,
-    "wypelnienie": 0.14,
-    "puls": 0.47
+    "wypelnienie": 0.22,
+    "puls": 0.45
   },
   "projekty": {
     "plac_nr_3": {
       "placR": 8,
       "tlo": "las",
       "placOn": true,
-      "rozmycie": 0.27,
-      "ostrosc": 15,
+      "rozmycie": 0.29,
+      "ostrosc": 13,
       "kadr": {
         "p": [
           -5.765,
@@ -238,19 +238,19 @@ window.AMNON_SETTINGS = {
       "obiekty": [
         [
           "lezak",
-          -7.452,
+          -7.928,
           -5.331,
           13
         ],
         [
           "lezak",
-          -7.406,
+          -8.091,
           -4.447,
           13
         ],
         [
           "lezak",
-          -7.368,
+          -8.099,
           -3.477,
           17.2
         ],
@@ -321,19 +321,19 @@ window.AMNON_SETTINGS = {
   "mat": {
     "LAMINAT": {
       "rough": 0.22,
-      "spec": 0.69,
+      "spec": 0.54,
       "coat": 0.4,
       "coatRough": 0.18,
-      "env": 1.05,
+      "env": 0.75,
       "rysy": 0.75,
-      "mikro": 2.1,
+      "mikro": 1.7,
       "faktura": 0.25,
       "skala": 0.2
     },
     "STAL": {
       "rMin": 0.08,
-      "rZakres": 0.55,
-      "env": 1.1
+      "rZakres": 0.47,
+      "env": 0.95
     },
     "PRZEZROCZYSTY": {
       "rough": 0.045,
@@ -359,9 +359,12 @@ window.AMNON_SETTINGS = {
       "nasycenie_krzewow": 1
     },
     "DRZEWA": {
+      "cien_lisci": 0.47,
+      "dziury": 0.43,
+      "zroznicowanie": 0.31,
       "nasycenie": 0.82,
-      "jasnosc": 0.92,
-      "cien_korony": 0.6,
+      "jasnosc": 0.96,
+      "cien_korony": 0.48,
       "cien_rzucany": 0.47,
       "kora_jasnosc": 1.01,
       "kora_cien": 0.45
