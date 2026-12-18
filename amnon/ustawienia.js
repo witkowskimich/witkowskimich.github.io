@@ -61,15 +61,15 @@ window.AMNON_SETTINGS = {
     "projRot": 0
   },
   "luki": {
-    "fale": 2.7,
-    "piana": 1.12,
-    "rozbryzg": 1.55,
-    "zalamanie": 1.65,
+    "fale": 0.85,
+    "piana": 0.15,
+    "rozbryzg": 0.95,
+    "zalamanie": 3,
     "kolor": "#f0fbff",
-    "krycie": 0.3,
-    "jasnosc": 0.51,
-    "predkosc": 3.5,
-    "rozrzut": 0.11,
+    "krycie": 0.08,
+    "jasnosc": 0.74,
+    "predkosc": 2.6,
+    "rozrzut": 0.12,
     "grubosc": 0.7,
     "tempo": 1.2
   },
