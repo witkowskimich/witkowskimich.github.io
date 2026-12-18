@@ -355,7 +355,49 @@ window.AMNON_SETTINGS = {
       "ppTemp": -0.02,
       "ppWin": 0.36,
       "sc_szer": 12.94,
-      "sc_projY": 1.31
+      "sc_projY": 1.31,
+      "materialy": {
+        "v": "pmxsw38rh",
+        "n": [],
+        "c": {
+          "LAMINAT_CZERWONY": [
+            "3026",
+            0,
+            0.9,
+            0.41,
+            1
+          ],
+          "LAMINAT_ZIELONY": [
+            "6018",
+            0,
+            0.9,
+            0.37,
+            1
+          ],
+          "LEKSAN": [
+            "",
+            0,
+            0.9,
+            0.91,
+            0.22,
+            "#333333"
+          ],
+          "Balustrada_1.001": [
+            "",
+            1,
+            0.73,
+            0.5,
+            1
+          ]
+        },
+        "a": [
+          [
+            "ANACONDA_KOLNIERZE001",
+            "LAMINAT_BLEKIT_PASKI",
+            "LAMINAT_BLEKIT"
+          ]
+        ]
+      }
     }
   },
   "mat": {
